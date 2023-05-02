@@ -6,8 +6,10 @@ Somos la clase de 2º de Desarrollo de Aplicaciones Web del Centro Integrado de 
 
 Hemos realizado esta página web como última parte a nuestro módulo final de Proyecto de desarrollo de aplicaciones web, en la que todo el equipo ha desarrollado las distintas partes de la página bajo la metodología de trabajo ágil llamada Scrum. 
 
-![tarjeta_alejandro](https://user-images.githubusercontent.com/113903195/235730467-e4e9d311-d702-42fd-abbe-78f06a2e5468.png)
+![tarjetaAlejandro](https://user-images.githubusercontent.com/113903195/235733617-8b9a09bc-dedc-4443-979b-43520da02630.png)
 
-![Captura](https://user-images.githubusercontent.com/113903195/235730498-6d80f85e-eac6-41c1-a4ab-449028c969f0.JPG)
+![captura_isa](https://user-images.githubusercontent.com/113903195/235733668-75aa9867-aff2-4132-8104-eb0150315b9d.png)
+
+
 
 ### 3. Vídeo promocional
