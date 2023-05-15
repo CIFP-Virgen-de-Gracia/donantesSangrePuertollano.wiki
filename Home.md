@@ -10,6 +10,7 @@ Hemos realizado esta página web como última parte a nuestro módulo final de P
 
 ![captura_isa](https://user-images.githubusercontent.com/113903195/235733668-75aa9867-aff2-4132-8104-eb0150315b9d.png)
 
+![mario](https://github.com/CIFP-Virgen-de-Gracia/donantesSangrePuertollano/assets/113903195/0c02407a-dc74-4fb7-8208-b5eadb7e93c3)
 
 
 ### 3. Vídeo promocional
