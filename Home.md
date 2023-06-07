@@ -8,7 +8,7 @@ Hemos realizado esta página web como última parte a nuestro módulo final de P
 
 ![fotoalex](https://github.com/CIFP-Virgen-de-Gracia/donantesSangrePuertollano/assets/113903195/4c6e9d9b-5934-4d77-a017-16d201e96338)
 
-![foto isa](https://github.com/CIFP-Virgen-de-Gracia/donantesSangrePuertollano/assets/113903195/2295c16e-8b04-46ea-921a-9f5823c63eee)
+![fotoisa](https://github.com/CIFP-Virgen-de-Gracia/donantesSangrePuertollano/assets/113903195/70bc4ef5-6084-479b-902f-2d5c2537042d)
 
 ![fotomario](https://github.com/CIFP-Virgen-de-Gracia/donantesSangrePuertollano/assets/113903195/496acece-53cb-44a1-8aa2-468b51b54962)
 
