@@ -6,13 +6,12 @@ Somos la clase de 2º de Desarrollo de Aplicaciones Web del Centro Integrado de 
 
 Hemos realizado esta página web como última parte a nuestro módulo final de Proyecto de desarrollo de aplicaciones web, en la que todo el equipo ha desarrollado las distintas partes de la página bajo la metodología de trabajo ágil llamada Scrum. 
 
-![tarjetaAlejandro](https://user-images.githubusercontent.com/113903195/235733617-8b9a09bc-dedc-4443-979b-43520da02630.png)
+![fotoalex](https://github.com/CIFP-Virgen-de-Gracia/donantesSangrePuertollano/assets/113903195/4c6e9d9b-5934-4d77-a017-16d201e96338)
 
-![captura_isa](https://user-images.githubusercontent.com/113903195/235733668-75aa9867-aff2-4132-8104-eb0150315b9d.png)
+![foto isa](https://github.com/CIFP-Virgen-de-Gracia/donantesSangrePuertollano/assets/113903195/2295c16e-8b04-46ea-921a-9f5823c63eee)
 
-![mario](https://github.com/CIFP-Virgen-de-Gracia/donantesSangrePuertollano/assets/113903195/0c02407a-dc74-4fb7-8208-b5eadb7e93c3)
+![fotomario](https://github.com/CIFP-Virgen-de-Gracia/donantesSangrePuertollano/assets/113903195/496acece-53cb-44a1-8aa2-468b51b54962)
 
 ![tarjeta](https://github.com/CIFP-Virgen-de-Gracia/donantesSangrePuertollano/assets/113903151/dfccecd1-2339-4ff5-bd57-0de0d43384f6)
-
 
 ### 3. Vídeo promocional
